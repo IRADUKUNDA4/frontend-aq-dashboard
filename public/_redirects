@@ -1,0 +1,14 @@
+# Every path serves the app, which then routes it in the browser.
+#
+# The dashboard uses BrowserRouter, so /performance is a route React Router
+# resolves after index.html has loaded — there is no file at that path. Clicking
+# through from the home page works because no request is made. Reloading, or
+# opening a link to it directly, asks Netlify for a file that does not exist, and
+# Netlify answers with its own 404 page: the app never starts.
+#
+# 200 rather than 301: the browser keeps the URL it asked for, so the router can
+# read it and show the right page. A redirect would rewrite it to / and lose it.
+#
+# Vite copies everything in public/ to the root of dist/, which is where Netlify
+# looks for this file.
+/*    /index.html   200
