@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Environment files (keep only the template)
+.env
+.env.*
+!.env.example
+
+# Test coverage and caches
+coverage/
+.vite/
+.vitest/
+.eslintcache
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python (scripts/build_mock_data.py)
+__pycache__/
+*.pyc
+.venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.claude/settings.local.json
+*.swp
+*.suo
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/launch.json
